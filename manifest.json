@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "ETH → INJ Address Converter",
+  "version": "1.0.0",
+  "description": "Select an Ethereum address, right-click, and copy it as an Injective (inj1...) address.",
+  "permissions": ["contextMenus", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ETH → INJ Converter",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ETH → INJ</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 360px;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0f0f1a;
+      color: #e0e0f0;
+    }
+    h1 {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: .04em;
+      color: #7b8cde;
+      margin-bottom: 14px;
+    }
+    label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: .06em; }
+    input, .result-box {
+      width: 100%;
+      margin-top: 4px;
+      margin-bottom: 12px;
+      padding: 8px 10px;
+      border-radius: 6px;
+      border: 1px solid #2a2a3e;
+      background: #1a1a2e;
+      color: #e0e0f0;
+      font: 12px/1.5 monospace;
+      outline: none;
+    }
+    input:focus { border-color: #7b8cde; }
+    .result-box {
+      min-height: 36px;
+      word-break: break-all;
+      color: #a3e6b0;
+      cursor: default;
+    }
+    .result-box.error { color: #e87070; }
+    .result-box.placeholder { color: #444; }
+    button {
+      width: 100%;
+      padding: 8px;
+      border-radius: 6px;
+      border: none;
+      background: #7b8cde;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:disabled { background: #2a2a3e; color: #555; cursor: default; }
+    button:not(:disabled):hover { background: #6a7bcc; }
+    .copied { background: #2ea86a !important; }
+  </style>
+</head>
+<body>
+  <h1>ETH → INJ Address Converter</h1>
+  <label for="eth-input">Ethereum address</label>
+  <input id="eth-input" type="text" placeholder="0x..." spellcheck="false" autocomplete="off">
+  <label>Injective address</label>
+  <div id="inj-output" class="result-box placeholder">—</div>
+  <button id="copy-btn" disabled>Copy INJ address</button>
+  <script src="bech32.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
